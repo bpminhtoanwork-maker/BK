@@ -1,0 +1,41 @@
+:root { --primary: #2563eb; --sidebar: #1e293b; --bg: #f8fafc; --white: #fff; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); margin: 0; display: flex; height: 100vh; overflow: hidden; }
+
+/* SIDEBAR */
+.sidebar { width: 240px; background: var(--sidebar); color: white; padding: 20px; display: flex; flex-direction: column; }
+.sidebar-brand { font-size: 1.5rem; font-weight: bold; margin-bottom: 40px; text-align: center; }
+.nav-item { width: 100%; padding: 12px; background: none; border: none; color: #94a3b8; text-align: left; cursor: pointer; border-radius: 8px; margin-bottom: 5px; }
+.nav-item.active { background: var(--primary); color: white; }
+.btn-logout { margin-top: auto; padding: 10px; background: #ef4444; border: none; color: white; border-radius: 8px; cursor: pointer; }
+
+/* CONTENT */
+.content-area { flex: 1; padding: 30px; overflow-y: auto; }
+.tab-pane { display: none; }
+.tab-pane.active { display: block; animation: fadeIn 0.3s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* CARDS & TABLES */
+.card { background: var(--white); padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); margin-bottom: 25px; }
+.table-responsive { overflow-x: auto; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 800px; }
+th, td { padding: 15px; border-bottom: 1px solid #f1f5f9; text-align: left; }
+.sticky-col { position: sticky; left: 0; background: white; font-weight: bold; }
+
+/* BÁO CÁO INPUTS */
+.td-input { border: 1px solid #e2e8f0; padding: 8px; border-radius: 6px; width: 80px; }
+.w-150 { width: 150px; }
+.bill-link { color: var(--primary); font-weight: bold; cursor: pointer; text-decoration: underline; }
+
+/* STATUS */
+.cell-busy { background: #fee2e2; color: #991b1b; font-weight: bold; text-align: center; font-size: 11px; }
+.cell-free { color: #10b981; text-align: center; }
+
+/* MODAL */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modal-box { background: white; padding: 30px; border-radius: 16px; width: 400px; }
+
+/* FILTER BAR */
+.filter-bar { display: flex; gap: 15px; align-items: center; margin-bottom: 10px; }
+.mode-switch { background: #e2e8f0; padding: 5px; border-radius: 10px; display: flex; }
+.mode-btn { padding: 8px 15px; border: none; background: none; border-radius: 8px; cursor: pointer; }
+.mode-btn.active { background: var(--white); color: var(--primary); box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
